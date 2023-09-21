@@ -1,4 +1,4 @@
-# Prismic
+# Content Relationship
 
 Eerst hebben we een homepage type aangemaakt, die een title field heeft. Hierop komen alle squads custom types te staan in een lijstje. Deze squad worden opgehaald door middel van `getAllByType`:
 
