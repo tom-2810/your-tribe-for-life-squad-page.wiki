@@ -1,3 +1,4 @@
+## Instalatie
 Wij zijn begonnen met het installeren van sveltekit en primsic.
 
 Dit hebben wij gedaan met de documentatie van [sveltekit](https://kit.svelte.dev/docs/creating-a-project) en [prismic](https://prismic.io/docs/svelte-install), vooral de documentatie van sveltekit. De instalatie die wij gedaan hebben is het volgende:
@@ -11,6 +12,6 @@ npx slicemachien
 npm run slicemachine
 ```
 
-# Data-model
+## Data-model
 
 <img width="1184" alt="Screenshot 2023-09-21 at 10 30 35" src="https://github.com/tom-2810/your-tribe-for-life-squad-page/assets/112861614/dae87978-6f37-4231-afe3-fbe6f64364c6">
