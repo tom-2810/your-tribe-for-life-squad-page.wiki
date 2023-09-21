@@ -15,3 +15,7 @@ npm run slicemachine
 ## Data-model
 
 <img width="1184" alt="Screenshot 2023-09-21 at 10 30 35" src="https://github.com/tom-2810/your-tribe-for-life-squad-page/assets/112861614/dae87978-6f37-4231-afe3-fbe6f64364c6">
+
+## Project stories
+
+We hebben wat stories aangemaakt met een aantal bullet points waaraan blijkt dat deze taak voltooid is.
