@@ -1,0 +1,11 @@
+## figma ontwerp
+https://www.figma.com/file/4Id6pGSYEC4Ui94vnPUWYm/squadpage?type=design&node-id=1-5&mode=design&t=N1JE3echrxa3CSpf-0
+
+Ik heb een ontwerp gemaakt in figma.
+
+## figma ontwerp uitbrijden
+https://www.figma.com/file/4Id6pGSYEC4Ui94vnPUWYm/squadpage?type=design&node-id=172-189&mode=design&t=N1JE3echrxa3CSpf-0
+
+Het eerste ontwerp is gemaakt zonder auto layout zo alles staat `absolute` op de pagina. Dit is prima om het ontwerp te bekijken en een feeling er voor te krijgen. Ik heb ervoor gekozen om het bestaande ontwerp te uitbrijden door het ontwerp na te maken met 'auto layout'. auto layout werkt het zelfde als `display: flex` in coden. Door het design aan te passen kan ik een beeld creëren hoe het zou werken op de website. 
+
+Tijdens het maken heb ik moeten nadenken hoe ik de header aan de onderkant wil houden en als er een bij komt de ander omhoog beweegt. Mijn oplossing is om een container een x hoogte te geven waar alle titels in passen, op deze manier kan ik met `display: flex` de titels aan de onderkant van de container plaatsen en als er een titel bij komt behoud het de zelfde bodem.
