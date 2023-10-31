@@ -16,7 +16,7 @@ npm run slicemachine
 
 <img width="1184" alt="Screenshot 2023-09-21 at 10 30 35" src="https://github.com/tom-2810/your-tribe-for-life-squad-page/assets/112861614/dae87978-6f37-4231-afe3-fbe6f64364c6">
 
-
+<br><br><br>
 IK (Sascha) heb in een teams call met Tom aan dit project zitten werken/bespreken. Tom heeft het data model gemaakt, ik zelf begrijp dit model nog niet helemaal. Tom heeft het proberen uit te legen en ik volg wat er gebeur, maar ik heb moeite om een data model te begrijpen. Zit is iets waar ik me nog meer in moet verdiepen.
 
 ## Project stories
